@@ -5,13 +5,18 @@ on:
     tags:
       - 'v*'
   workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Existing release tag to attach the APK to (e.g. v0.1.0)'
+        required: false
+        default: ''
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-apk:
-    name: Build debug APK
+    name: Build and publish debug APK
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -40,3 +45,17 @@ jobs:
           name: SmartBox-APK
           path: android/dist/*.apk
           if-no-files-found: error
+
+      # On a tag push (or when a tag is given via workflow_dispatch) attach the
+      # freshly built APK to that GitHub Release, creating the release if needed.
+      - name: Attach APK to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/') || inputs.tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag || github.ref_name }}
+        run: |
+          set -eu
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1 \
+            || gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "SmartBox $TAG" --generate-notes
+          gh release upload "$TAG" android/dist/*.apk --repo "$GITHUB_REPOSITORY" --clobber
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json url,assets --jq '.url, (.assets[] | "\(.name)  \(.size) bytes")'
