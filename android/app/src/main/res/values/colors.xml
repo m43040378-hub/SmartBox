@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="smartbox_bg">#070912</color>
+    <color name="smartbox_bg_elevated">#0B0E22</color>
+    <color name="smartbox_accent">#6A7BFF</color>
+    <color name="ic_launcher_background">#070912</color>
+</resources>

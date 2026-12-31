@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartBox</string>
+    <!-- Persian (default) -->
+    <string name="saved_toast">ذخیره شد: %1$s</string>
+    <string name="save_failed">ذخیره‌ی فایل ناموفق بود</string>
+    <string name="link_not_found">برنامه‌ای برای باز کردن این پیوند پیدا نشد</string>
+    <!-- English (non-Persian devices) -->
+    <string name="saved_toast_en">Saved: %1$s</string>
+    <string name="save_failed_en">Could not save the file</string>
+    <string name="link_not_found_en">No app found to open this link</string>
+</resources>

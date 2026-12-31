@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SmartBox" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/smartbox_bg</item>
+        <item name="android:colorBackground">@color/smartbox_bg</item>
+        <item name="android:statusBarColor">@color/smartbox_bg</item>
+        <item name="android:navigationBarColor">@color/smartbox_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">@color/smartbox_accent</item>
+        <item name="android:colorPrimary">@color/smartbox_bg_elevated</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+</resources>

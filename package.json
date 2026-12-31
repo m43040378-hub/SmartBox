@@ -1,0 +1,39 @@
+{
+  "name": "smartbox",
+  "productName": "SmartBox",
+  "version": "0.1.0",
+  "description": "SmartBox — a modern, glassmorphic, bilingual (fa/en) hub for chatting with multiple AI providers. Pure HTML/CSS/JS, plus an Android WebView shell.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "mohammad (m43040378-hub)",
+  "homepage": "https://github.com/m43040378-hub/SmartBox#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/m43040378-hub/SmartBox.git"
+  },
+  "bugs": {
+    "url": "https://github.com/m43040378-hub/SmartBox/issues"
+  },
+  "keywords": [
+    "smartbox",
+    "ai",
+    "chat",
+    "pwa",
+    "glassmorphism",
+    "rtl",
+    "persian",
+    "fa-ir",
+    "android",
+    "webview"
+  ],
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "serve": "npx --yes serve -l 8080 .",
+    "check": "node scripts/check-syntax.mjs",
+    "android:build": "bash android/build-apk.sh"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
