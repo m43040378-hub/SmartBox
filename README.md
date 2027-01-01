@@ -5,7 +5,7 @@
 > محیطی هوشمند، مدرن و یکپارچه برای دسترسی به ابزارهای هوش مصنوعی — ساخته‌شده با HTML، CSS و JavaScript خالص.
 > A modern, glassmorphic hub for talking to AI models from several providers — built with plain HTML, CSS and JavaScript.
 
-**نسخه / Version: `0.1.0`** · وب‌اپ (PWA) + اپلیکیشن اندروید (WebView) · [تغییرات / Changelog](CHANGELOG.md) · [Release v0.1.0](https://github.com/m43040378-hub/SmartBox/releases/tag/v0.1.0)
+**نسخه‌ی وب / Web version: `0.1.0`** · **APK: [v0.2.0](https://github.com/m43040378-hub/SmartBox/releases/tag/v0.2.0)** · وب‌اپ (PWA) + اپلیکیشن اندروید (WebView) · [تغییرات / Changelog](CHANGELOG.md) · [Release v0.1.0](https://github.com/m43040378-hub/SmartBox/releases/tag/v0.1.0)
 
 | دسکتاپ / Desktop | موبایل / Mobile |
 | --- | --- |
@@ -74,17 +74,24 @@ npx serve -l 8080 .
 
 | | |
 | --- | --- |
-| فایل | `SmartBox-v0.1.0-debug.apk` — پیوستِ همین نسخه در [Releases](https://github.com/m43040378-hub/SmartBox/releases/tag/v0.1.0) |
+| فایل | `SmartBox-v0.2.0-debug.apk` — پیوستِ نسخه‌ی [v0.2.0 در Releases](https://github.com/m43040378-hub/SmartBox/releases/tag/v0.2.0) (نسخه‌ی قبلی: [v0.1.0](https://github.com/m43040378-hub/SmartBox/releases/tag/v0.1.0)) |
 | نام بسته | `com.smartbox.app` |
 | نام نمایشی | SmartBox (آیکون تطبیقی با نشان SmartBox) |
-| نسخه | `0.1.0` (versionCode `1`) |
+| نسخه | `0.2.0` در تگ و عنوان انتشار (داخل خودِ APK هنوز `versionName 0.1.0` / `versionCode 1` ثبت شده است) |
 | حداقل اندروید | **7.0 Nougat (API 24)** و بالاتر |
 | Target SDK | 34 (Android 14) |
-| حجم | حدود **۰٫۶ مگابایت** |
+| حجم | ۷۰۱٬۰۰۸ بایت (حدود **۰٫۷ مگابایت**) |
 | امضا | کلید debug اندروید (برای نصب دستی/ sideload مناسب است، نه انتشار در فروشگاه) |
-| مجوزها | `INTERNET` (فقط برای اتصال زنده)، `ACCESS_NETWORK_STATE` |
+| مجوزها | `INTERNET` (فقط برای اتصال زنده) |
+| SHA-256 | `cf4e8e36d4463550f4b117facf9cb58f84975b16193352d10f15eb373990e4e9` |
 
-**نصب:** فایل APK را روی گوشی کپی کنید، بازش کنید و در صورت درخواست به مرورگر/فایل‌منیجر اجازه‌ی «نصب برنامه‌های ناشناس» بدهید. برنامه کاملاً آفلاین کار می‌کند؛ برای تماس زنده با ارائه‌دهنده‌ها اینترنت لازم است.
+این بیلد اندروید جعبه‌ابزار داخلی را هم دارد (۱۶ ابزار: دستیار متن، تبدیل تاریخ و سن، عدد به حروف، قسط وام، درصد و تخفیف، اصلاح و شمارش متن، ساخت QR، خواندن QR از تصویر، ماشین‌حساب، تبدیل واحد، تایمر و کرنومتر، رمزساز، یادداشت‌ها، کارها، ابزار شبکه و تاریخچه‌ی ابزارها). سورس وبِ داخل این مخزن همچنان همان نسخه‌ی `0.1.0` است.
+
+**نصب:** فایل APK را روی گوشی کپی کنید و بازش کنید. برنامه کاملاً آفلاین کار می‌کند؛ برای تماس زنده با ارائه‌دهنده‌ها اینترنت لازم است.
+
+> **⚠️ اول نسخه‌ی قبلی را پاک کنید.** قبل از نصب این نسخه، نسخه‌ی قبلی SmartBox را از گوشی پاک کنید (Uninstall) و سپس این نسخه را نصب کنید. اگر این نسخه را روی نسخه‌ی قبلی نصب کنید، ممکن است به‌خاطر تعارض امضا خطا بگیرید.
+
+**اگر موقع نصب خطا یا هشدار دیدید، طبیعی است.** ممکن است پیام‌هایی مثل هشدار Play Protect، «برنامه‌ی ناشناس» یا «App not installed» ببینید. علتش این است که سازنده حساب Google Play Developer ندارد و برنامه در Google Play منتشر نشده؛ بنابراین گوگل این برنامه را در فهرست برنامه‌های شناخته‌شده‌ی خود پیدا نمی‌کند و درباره‌اش هشدار می‌دهد. برای نصب، گزینه‌ی «Install anyway / نصب با وجود هشدار» یا اجازه‌ی «نصب برنامه‌های ناشناس» را انتخاب کنید. این توضیح فقط علت پیام را می‌گوید و به معنای تأیید برنامه از سوی گوگل نیست.
 
 **ساخت از سورس** (بدون Gradle و Android Studio):
 
@@ -230,17 +237,24 @@ Syntax-check every module: `npm run check`.
 
 | | |
 | --- | --- |
-| File | `SmartBox-v0.1.0-debug.apk` — attached to the [v0.1.0 release](https://github.com/m43040378-hub/SmartBox/releases/tag/v0.1.0) |
+| File | `SmartBox-v0.2.0-debug.apk` — attached to the [v0.2.0 release](https://github.com/m43040378-hub/SmartBox/releases/tag/v0.2.0) (previous: [v0.1.0](https://github.com/m43040378-hub/SmartBox/releases/tag/v0.1.0)) |
 | Package | `com.smartbox.app` |
 | Label / icon | SmartBox, adaptive launcher icon |
-| Version | `0.1.0` (versionCode `1`) |
+| Version | `0.2.0` in the release tag and title (the APK itself still reports `versionName 0.1.0` / `versionCode 1`) |
 | Minimum Android | **7.0 Nougat (API 24)** |
 | Target SDK | 34 (Android 14) |
-| Size | ≈ **0.6 MB** |
+| Size | 701,008 bytes (≈ **0.7 MB**) |
 | Signing | Android debug key (fine for sideloading, not for store publishing) |
-| Permissions | `INTERNET` (live API calls only), `ACCESS_NETWORK_STATE` |
+| Permissions | `INTERNET` (live API calls only) |
+| SHA-256 | `cf4e8e36d4463550f4b117facf9cb58f84975b16193352d10f15eb373990e4e9` |
 
-**Install:** copy the APK to the phone, open it and allow *Install unknown apps* for the file manager/browser if asked. The app works fully offline; live provider calls need internet.
+This Android build also bundles a built-in toolbox (16 tools: AI text helper, date & age converter, number to words, loan payment, percent & discount, text cleanup & count, QR generator, QR from image, calculator, unit converter, timer & stopwatch, password generator, notes, to-do list, network tools and tool history). The web source in this repository is still `0.1.0`.
+
+**Install:** copy the APK to the phone and open it. The app works fully offline; live provider calls need internet.
+
+> **⚠️ Uninstall the previous version first.** Before installing this build, remove the previous SmartBox version from the phone (Uninstall), then install this one. Installing on top of the previous version may fail with a signature conflict.
+
+**If you see an error or warning while installing, that is expected.** You may see messages such as a Play Protect warning, "unknown app", or "App not installed". The reason is that the developer does not have a Google Play Developer account and the app is not published on Google Play, so Google cannot find this app in its list of known apps and warns about it. To install, choose "Install anyway" or allow "Install unknown apps". This note only explains the message; it does not mean the app has been reviewed or approved by Google.
 
 **Build from source** (no Gradle, no Android Studio):
 
